@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">Inference_Benchmarks</string>
+    <string name="title_activity_ttshaptic_demo">TTSHapticDemoActivity</string>
 </resources>

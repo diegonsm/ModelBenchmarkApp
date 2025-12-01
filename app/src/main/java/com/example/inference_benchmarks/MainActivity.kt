@@ -15,6 +15,7 @@ import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import android.content.Intent
 
 class MainActivity : AppCompatActivity() {
 
@@ -44,6 +45,10 @@ class MainActivity : AppCompatActivity() {
         mobileNetSsdButton.setOnClickListener { runMobileNetSsdBenchmark() }
         midasButton.setOnClickListener { runMidasBenchmark() }
         depthAnythingButton.setOnClickListener { runDepthAnythingBenchmark() }
+
+        findViewById<Button>(R.id.ttsHapticButton).setOnClickListener {
+            startActivity(Intent(this, TTSHapticDemoActivity::class.java))
+        }
     }
 
     private fun setButtonsEnabled(enabled: Boolean) {

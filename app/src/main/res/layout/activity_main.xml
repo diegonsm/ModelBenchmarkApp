@@ -122,6 +122,15 @@
             android:backgroundTint="#9C27B0"
             android:layout_marginBottom="16dp"/>
 
+	<Button
+    	    android:id="@+id/ttsHapticButton"
+    	    android:layout_width="match_parent"
+    	    android:layout_height="56dp"
+   	    android:text="TTS and Haptic Demo"
+   	    android:textSize="16sp"
+    	    android:backgroundTint="#9C27B0"
+    	    android:layout_marginTop="24dp" />
+
         <!-- Results Card -->
         <LinearLayout
             android:layout_width="match_parent"

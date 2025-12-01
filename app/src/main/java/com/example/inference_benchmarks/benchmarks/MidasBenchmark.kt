@@ -129,7 +129,7 @@ class MidasBenchmark(
         for (y in 0 until height) {
             for (x in 0 until width) {
                 val normalized = ((depthMap[y][x] - minVal) / range * 255).toInt().coerceIn(0, 255)
-                val inverted = 255 - normalized
+                val inverted = 255 - normalized 
                 bitmap.setPixel(x, y, Color.rgb(inverted, inverted, inverted))
             }
         }
