@@ -156,7 +156,7 @@ class TTSHapticDemoActivity : AppCompatActivity(), TextToSpeech.OnInitListener {
     private fun alertObstacle() {
         vibrateStrong()
         speak("Warning! Obstacle detected ahead. Please stop.")
-        updateStatus("⚠️ OBSTACLE ALERT\nHaptic: Strong vibration pattern\nTTS: Warning message spoken")
+        updateStatus("OBSTACLE ALERT\nHaptic: Strong vibration pattern\nTTS: Warning message spoken")
     }
 
     private fun alertTurn() {
